@@ -1,0 +1,13 @@
+{
+  "name": "winterfest-2026",
+  "version": "0.1.0",
+  "description": "Browser multiplayer game for a classroom cloud-computing demo (Winterfest 2026)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/sim_map.js && node tests/sim_server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  }
+}
