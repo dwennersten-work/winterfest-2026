@@ -9,7 +9,7 @@
 
 ## Before the build session (teacher)
 - [x] Write the **Gameplay** section of `requirements.md` (and game day, players, game length)
-- [ ] Create the public GitHub repo `dwennersten-work/winterfest-2026` and push this folder (`git init`, commit, push to `main`)
+- [x] Create the public GitHub repo `dwennersten-work/winterfest-2026` and push this folder (`git init`, commit, push to `main`)
 
 ## Phase 1 — MVP: Winterfest (built on Stain Wars)
 - [x] Bigger snowy North Pole town (5x5 blocks, 22 buildings with stairs, Ice Towers, Ice Rink with a giant tree, pine trees, snow forts, Cocoa Fuel station, ziplines)
